@@ -1,0 +1,119 @@
+.body{
+  position: relative;
+}
+// Here you can add other styles
+.required-field{color: red}
+th.sorting {
+  padding: initial;
+}
+th.sorting:after {
+}
+th.sorting a {
+  cursor: pointer;
+  color: #4f5d73;
+  padding: 0.5rem;
+  display: block;
+  position: relative;
+  text-decoration: none;
+}
+.sorting a::after {
+  font-family: "fontello";
+  content: "\f0dc";
+  position: absolute;
+  top: 50%;
+  margin-top: -10px;
+  right: 11px;
+  color: #9e9e9e;
+}
+.sorting a.asc::after {
+  font-family: "fontello";
+  content: "\f0dd";
+  position: absolute;
+  top: 50%;
+  margin-top: -10px;
+  right: 11px;
+  color: #39f;
+}
+.sorting a.desc::after {
+  font-family: "fontello";
+  content: "\f0de";
+  position: absolute;
+  top: 50%;
+  margin-top: -10px;
+  right: 11px;
+  color: #39f;
+}
+table {
+  /*
+  border-collapse: separate;
+  border-spacing: 0;*/
+}
+table i {
+  font-size: 1.2rem;
+  color: #39f;
+}
+.table-fixed thead th {
+  position: sticky;
+  position: -webkit-sticky;
+  top: 0;
+  z-index: 999;
+  background-color: #c3bebe;
+  color: #fff;
+}
+.table-fixed td {
+  /*white-space: nowrap;*/
+}
+.sticky-One {
+  position: sticky;
+  width: 26px;
+  background-color: white;
+  left: 0px;
+}
+.sticky-Two {
+  position: sticky;
+  left: 26px;
+  width: 70px;
+  background-color: white;
+}
+.sticky-Three {
+  position: sticky;
+  left: 96px;
+  width: 250px;
+  background-color: white;
+  white-space: inherit !important;
+}
+.sticky-Four {
+  position: sticky;
+  left: 346px;
+  width: 34px;
+  background-color: white;
+}
+.sticky-Fife {
+  position: sticky;
+  left: 380px;
+  width: 100px;
+  background-color: white;
+}
+th.sticky-Three,
+th.sticky-Two,
+th.sticky-One,
+th.sticky-Fife,
+th.sticky-Fife {
+  z-index: 1000 !important;
+}
+.sticky-Fife:after {
+  content: "";
+  display: block;
+  width: 6px;
+  background-image: linear-gradient(90deg, #c5b1d433 0, #c5b1d400);
+  height: 100%;
+  position: absolute;
+  top: 0;
+  right: -6px;
+}
+tfoot td {
+  position: sticky;
+  bottom: 0px;
+  z-index: 1000;
+  background-color: #c3bebe !important;
+}
